@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.local
+.env
+.env.*
+evidencias
+tests
+*.md
+*.log
+.vscode
+.DS_Store

@@ -1,0 +1,20 @@
+name: tas7-pokemon-pablo
+services:
+  web:
+    image: tas7-pokemon-pablo:local
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_POKEAPI_BASE_URL: ${VITE_POKEAPI_BASE_URL:?Define VITE_POKEAPI_BASE_URL en el archivo .env}
+    ports:
+      - "127.0.0.1:${APP_PORT:-8097}:8080"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 128m
+    cpus: 0.5

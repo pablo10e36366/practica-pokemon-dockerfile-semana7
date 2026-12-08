@@ -1,0 +1,179 @@
+{
+  "url": "http://127.0.0.1:8097/",
+  "comprobaciones": [
+    {
+      "nombre": "Exactamente diez tarjetas con los primeros diez Pokémon",
+      "correcto": true,
+      "detalle": [
+        "bulbasaur",
+        "ivysaur",
+        "venusaur",
+        "charmander",
+        "charmeleon",
+        "charizard",
+        "squirtle",
+        "wartortle",
+        "blastoise",
+        "caterpie"
+      ]
+    },
+    {
+      "nombre": "Diez descripciones completas obtenidas de la API",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Diez descripciones en español",
+      "correcto": true,
+      "detalle": [
+        "es",
+        "es",
+        "es",
+        "es",
+        "es",
+        "es",
+        "es",
+        "es",
+        "es",
+        "es"
+      ]
+    },
+    {
+      "nombre": "Las diez imágenes se descargaron correctamente",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Sin errores de JavaScript en la carga",
+      "correcto": true,
+      "detalle": []
+    },
+    {
+      "nombre": "Escritorio sin desplazamiento horizontal",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Consulta real al listado de diez elementos",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Los detalles y las especies respondieron correctamente",
+      "correcto": true,
+      "detalle": 21
+    },
+    {
+      "nombre": "Móvil de 390 px sin desplazamiento horizontal",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Las diez tarjetas permanecen disponibles en móvil",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Un error HTTP simulado muestra un mensaje comprensible",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "El fallo no presenta tarjetas incompletas como datos reales",
+      "correcto": true,
+      "detalle": null
+    },
+    {
+      "nombre": "Reintentar recupera diez tarjetas con respuestas reales",
+      "correcto": true,
+      "detalle": null
+    }
+  ],
+  "respuestas_api": [
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon?limit=10&offset=0",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/venusaur/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/ivysaur/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/bulbasaur/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/wartortle/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/charmander/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/charizard/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/squirtle/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/blastoise/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/charmeleon/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon/caterpie/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/1/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/2/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/8/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/9/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/10/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/7/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/5/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/3/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/4/",
+      "estado": 200
+    },
+    {
+      "url": "https://pokeapi.co/api/v2/pokemon-species/6/",
+      "estado": 200
+    }
+  ],
+  "errores_javascript": []
+}
